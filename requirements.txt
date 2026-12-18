@@ -1,0 +1,1 @@
+# No third-party Python packages required. Tkinter and SQLite are included with standard Python.
